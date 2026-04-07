@@ -1,0 +1,8 @@
+C:\Users\mrkki\ecommerce-microservices\product-service\src\main\java\com\ecommerce\product\controller\ProductController.java
+C:\Users\mrkki\ecommerce-microservices\product-service\src\main\java\com\ecommerce\product\dto\CreateProductRequest.java
+C:\Users\mrkki\ecommerce-microservices\product-service\src\main\java\com\ecommerce\product\dto\ProductResponse.java
+C:\Users\mrkki\ecommerce-microservices\product-service\src\main\java\com\ecommerce\product\exception\GlobalExceptionHandler.java
+C:\Users\mrkki\ecommerce-microservices\product-service\src\main\java\com\ecommerce\product\model\Product.java
+C:\Users\mrkki\ecommerce-microservices\product-service\src\main\java\com\ecommerce\product\ProductServiceApplication.java
+C:\Users\mrkki\ecommerce-microservices\product-service\src\main\java\com\ecommerce\product\repository\ProductRepository.java
+C:\Users\mrkki\ecommerce-microservices\product-service\src\main\java\com\ecommerce\product\service\ProductService.java

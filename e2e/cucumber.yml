@@ -1,0 +1,68 @@
+default:
+  require:
+    - cucumber/support/world.js
+    - cucumber/support/hooks.js
+    - cucumber/steps/**/*.steps.js
+  format:
+    - progress-bar
+    - html:cucumber-report.html
+  paths:
+    - cucumber/features/**/*.feature
+  parallel: 1
+
+api-only:
+  require:
+    - cucumber/support/world.js
+    - cucumber/support/hooks.js
+    - cucumber/steps/**/*.steps.js
+  format:
+    - progress-bar
+  paths:
+    - cucumber/features/**/*.feature
+
+users:
+  require:
+    - cucumber/support/world.js
+    - cucumber/support/hooks.js
+    - cucumber/steps/common.steps.js
+    - cucumber/steps/users.steps.js
+  paths:
+    - cucumber/features/users.feature
+
+products:
+  require:
+    - cucumber/support/world.js
+    - cucumber/support/hooks.js
+    - cucumber/steps/common.steps.js
+    - cucumber/steps/products.steps.js
+  paths:
+    - cucumber/features/products.feature
+
+orders:
+  require:
+    - cucumber/support/world.js
+    - cucumber/support/hooks.js
+    - cucumber/steps/common.steps.js
+    - cucumber/steps/users.steps.js
+    - cucumber/steps/products.steps.js
+    - cucumber/steps/orders.steps.js
+  paths:
+    - cucumber/features/orders.feature
+
+payments:
+  require:
+    - cucumber/support/world.js
+    - cucumber/support/hooks.js
+    - cucumber/steps/common.steps.js
+    - cucumber/steps/payments.steps.js
+  paths:
+    - cucumber/features/payments.feature
+
+notifications:
+  require:
+    - cucumber/support/world.js
+    - cucumber/support/hooks.js
+    - cucumber/steps/common.steps.js
+    - cucumber/steps/notifications.steps.js
+  paths:
+    - cucumber/features/notifications.feature

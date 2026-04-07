@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find c:/Users/mrkki/ecommerce-microservices/api-gateway/src -name *.java)",
+      "Bash(find c:/Users/mrkki/ecommerce-microservices/api-gateway/src -name *.yml -o -name *.yaml)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8081/api/users/1)",
+      "Bash(curl -s http://localhost:8081/api/users/1)",
+      "Bash(curl -s http://localhost:8081/actuator/health)",
+      "Bash(xargs grep:*)",
+      "Bash(find c:/Users/mrkki/ecommerce-microservices -path */src/main/java -name *.java ! -path */api-gateway/*)",
+      "Bash(find c:/Users/mrkki/ecommerce-microservices -path */src/main/java/*.java ! -path */api-gateway/*)",
+      "Bash(netstat -ano)"
+    ]
+  }
+}

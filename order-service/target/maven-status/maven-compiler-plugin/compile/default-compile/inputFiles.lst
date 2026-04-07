@@ -1,0 +1,13 @@
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\client\ProductClient.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\client\UserClient.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\controller\OrderController.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\converter\OrderStatusConverter.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\dto\CreateOrderRequest.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\dto\OrderResponse.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\exception\GlobalExceptionHandler.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\model\Order.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\model\OrderItem.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\OrderServiceApplication.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\repository\OrderItemRepository.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\repository\OrderRepository.java
+C:\Users\mrkki\ecommerce-microservices\order-service\src\main\java\com\ecommerce\order\service\OrderService.java
